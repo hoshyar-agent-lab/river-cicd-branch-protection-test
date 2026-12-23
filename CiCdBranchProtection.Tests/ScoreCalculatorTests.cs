@@ -8,8 +8,7 @@ public sealed class ScoreCalculatorTests
     [Fact]
     public void Add_ReturnsExpectedSum()
     {
-        // Intentional incorrect expectation for branch-protection enforcement testing.
-        Assert.Equal(5, ScoreCalculator.Add(2, 2));
+        Assert.Equal(4, ScoreCalculator.Add(2, 2));
     }
 
     [Theory]
