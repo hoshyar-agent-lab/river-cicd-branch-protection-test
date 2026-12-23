@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CiCdBranchProtection.Tests/CiCdBranchProtection.Tests.csproj" />
+  <Project Path="CiCdBranchProtection/CiCdBranchProtection.csproj" />
+</Solution>
